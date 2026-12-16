@@ -1,0 +1,14 @@
+extends: ../appworld.yaml
+experiment:
+  name: appworld_memorycard_eval
+react:
+  policy: N
+evaluation:
+  split: test_normal
+model:
+  temperature: 0.0
+memory:
+  strategy: memorycard
+  top_k: 3
+  max_chars: 4000
+  seed_file: data/memorycard/appworld/bank.json

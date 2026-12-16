@@ -1,0 +1,11 @@
+.env
+.env.*
+.venv/
+/.vscode/
+__pycache__/
+.pytest_cache/
+
+/data/appworld_roots/
+/data/memorycard/
+/data/runs/
+/data/test-tmp*/

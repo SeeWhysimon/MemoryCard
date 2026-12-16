@@ -1,0 +1,3 @@
+# Install in a Linux Python 3.11+ environment; then run: appworld install
+-r common.txt
+appworld

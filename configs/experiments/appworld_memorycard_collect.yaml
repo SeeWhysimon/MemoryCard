@@ -1,0 +1,11 @@
+extends: ../appworld.yaml
+experiment:
+  name: appworld_memorycard_collect
+react:
+  policy: D
+evaluation:
+  split: train
+model:
+  temperature: 0.3
+memory:
+  strategy: none

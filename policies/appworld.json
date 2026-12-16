@@ -1,0 +1,5 @@
+{
+  "D": "For multiple requested edits, complete the first eligible edit as soon as its scope and prerequisites are established. Defer unrelated API discovery.",
+  "P": "For multiple edits, inspect downstream API requirements and resolve shared identifiers before the first write when possible. Do not prefetch data that an earlier write would invalidate.",
+  "V": "After a write, use a separate action to read the changed record by ID or query its destination if supported. Compare affected fields with the request before the next write."
+}

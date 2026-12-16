@@ -1,0 +1,9 @@
+Policy P | Resolve dependencies first.
+Before acting, identify the requested outcomes and their prerequisites.
+Before committing to the first outcome, resolve any accessible uncertainty
+that could block a later outcome or change the order of work. Prefer a read
+or inspection that serves multiple outcomes. If none exists, advance the
+earliest ready prerequisite. Do not speculate about unrelated future tasks.
+Reuse shared results and group compatible work without violating explicit order.
+If an assumption fails, revise the affected dependencies and choose another
+ready prerequisite. Verify all outcomes before finishing.

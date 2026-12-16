@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "benchmark": "appworld",
+  "split": "train",
+  "seed": 42,
+  "selection": "sorted_ids_then_seeded_shuffle",
+  "tasks": [
+    {
+      "task_id": "afc0fce_2",
+      "scenario_id": "afc0fce"
+    },
+    {
+      "task_id": "27e1026_2",
+      "scenario_id": "27e1026"
+    },
+    {
+      "task_id": "76f2c72_1",
+      "scenario_id": "76f2c72"
+    },
+    {
+      "task_id": "07b42fd_2",
+      "scenario_id": "07b42fd"
+    },
+    {
+      "task_id": "ce359b5_1",
+      "scenario_id": "ce359b5"
+    },
+    {
+      "task_id": "c901732_1",
+      "scenario_id": "c901732"
+    },
+    {
+      "task_id": "29caf6f_1",
+      "scenario_id": "29caf6f"
+    },
+    {
+      "task_id": "34d9492_3",
+      "scenario_id": "34d9492"
+    },
+    {
+      "task_id": "6ea6792_2",
+      "scenario_id": "6ea6792"
+    },
+    {
+      "task_id": "60d0b5b_3",
+      "scenario_id": "60d0b5b"
+    },
+    {
+      "task_id": "771d8fc_1",
+      "scenario_id": "771d8fc"
+    },
+    {
+      "task_id": "771d8fc_3",
+      "scenario_id": "771d8fc"
+    },
+    {
+      "task_id": "c901732_2",
+      "scenario_id": "c901732"
+    },
+    {
+      "task_id": "2a163ab_2",
+      "scenario_id": "2a163ab"
+    },
+    {
+      "task_id": "afc0fce_3",
+      "scenario_id": "afc0fce"
+    },
+    {
+      "task_id": "aa8502b_2",
+      "scenario_id": "aa8502b"
+    },
+    {
+      "task_id": "b0a8eae_3",
+      "scenario_id": "b0a8eae"
+    },
+    {
+      "task_id": "ccb4494_2",
+      "scenario_id": "ccb4494"
+    },
+    {
+      "task_id": "82e2fac_1",
+      "scenario_id": "82e2fac"
+    },
+    {
+      "task_id": "aa8502b_3",
+      "scenario_id": "aa8502b"
+    },
+    {
+      "task_id": "7d7fbf6_2",
+      "scenario_id": "7d7fbf6"
+    },
+    {
+      "task_id": "e7a10f8_2",
+      "scenario_id": "e7a10f8"
+    },
+    {
+      "task_id": "d0b1f43_2",
+      "scenario_id": "d0b1f43"
+    },
+    {
+      "task_id": "b7a9ee9_1",
+      "scenario_id": "b7a9ee9"
+    },
+    {
+      "task_id": "6104387_1",
+      "scenario_id": "6104387"
+    },
+    {
+      "task_id": "22cc237_3",
+      "scenario_id": "22cc237"
+    },
+    {
+      "task_id": "692c77d_2",
+      "scenario_id": "692c77d"
+    },
+    {
+      "task_id": "ccb4494_3",
+      "scenario_id": "ccb4494"
+    },
+    {
+      "task_id": "60d0b5b_1",
+      "scenario_id": "60d0b5b"
+    },
+    {
+      "task_id": "76f2c72_2",
+      "scenario_id": "76f2c72"
+    },
+    {
+      "task_id": "b0a8eae_2",
+      "scenario_id": "b0a8eae"
+    },
+    {
+      "task_id": "6ea6792_3",
+      "scenario_id": "6ea6792"
+    },
+    {
+      "task_id": "6ea6792_1",
+      "scenario_id": "6ea6792"
+    },
+    {
+      "task_id": "e85d92a_2",
+      "scenario_id": "e85d92a"
+    },
+    {
+      "task_id": "771d8fc_2",
+      "scenario_id": "771d8fc"
+    },
+    {
+      "task_id": "cf6abd2_3",
+      "scenario_id": "cf6abd2"
+    },
+    {
+      "task_id": "287e338_1",
+      "scenario_id": "287e338"
+    },
+    {
+      "task_id": "692c77d_1",
+      "scenario_id": "692c77d"
+    },
+    {
+      "task_id": "302c169_3",
+      "scenario_id": "302c169"
+    },
+    {
+      "task_id": "2a163ab_1",
+      "scenario_id": "2a163ab"
+    },
+    {
+      "task_id": "b7a9ee9_3",
+      "scenario_id": "b7a9ee9"
+    },
+    {
+      "task_id": "c901732_3",
+      "scenario_id": "c901732"
+    },
+    {
+      "task_id": "82e2fac_2",
+      "scenario_id": "82e2fac"
+    },
+    {
+      "task_id": "22cc237_2",
+      "scenario_id": "22cc237"
+    },
+    {
+      "task_id": "6104387_2",
+      "scenario_id": "6104387"
+    },
+    {
+      "task_id": "ce359b5_2",
+      "scenario_id": "ce359b5"
+    },
+    {
+      "task_id": "07b42fd_3",
+      "scenario_id": "07b42fd"
+    },
+    {
+      "task_id": "29caf6f_2",
+      "scenario_id": "29caf6f"
+    },
+    {
+      "task_id": "692c77d_3",
+      "scenario_id": "692c77d"
+    },
+    {
+      "task_id": "7d7fbf6_3",
+      "scenario_id": "7d7fbf6"
+    },
+    {
+      "task_id": "302c169_2",
+      "scenario_id": "302c169"
+    },
+    {
+      "task_id": "d0b1f43_1",
+      "scenario_id": "d0b1f43"
+    },
+    {
+      "task_id": "34d9492_1",
+      "scenario_id": "34d9492"
+    },
+    {
+      "task_id": "229360a_3",
+      "scenario_id": "229360a"
+    },
+    {
+      "task_id": "22cc237_1",
+      "scenario_id": "22cc237"
+    },
+    {
+      "task_id": "b0a8eae_1",
+      "scenario_id": "b0a8eae"
+    },
+    {
+      "task_id": "7d7fbf6_1",
+      "scenario_id": "7d7fbf6"
+    },
+    {
+      "task_id": "e3d6c94_2",
+      "scenario_id": "e3d6c94"
+    },
+    {
+      "task_id": "27e1026_1",
+      "scenario_id": "27e1026"
+    },
+    {
+      "task_id": "e3d6c94_3",
+      "scenario_id": "e3d6c94"
+    },
+    {
+      "task_id": "302c169_1",
+      "scenario_id": "302c169"
+    },
+    {
+      "task_id": "ce359b5_3",
+      "scenario_id": "ce359b5"
+    },
+    {
+      "task_id": "76f2c72_3",
+      "scenario_id": "76f2c72"
+    },
+    {
+      "task_id": "2a163ab_3",
+      "scenario_id": "2a163ab"
+    },
+    {
+      "task_id": "07b42fd_1",
+      "scenario_id": "07b42fd"
+    },
+    {
+      "task_id": "e7a10f8_3",
+      "scenario_id": "e7a10f8"
+    },
+    {
+      "task_id": "afc0fce_1",
+      "scenario_id": "afc0fce"
+    },
+    {
+      "task_id": "e7a10f8_1",
+      "scenario_id": "e7a10f8"
+    },
+    {
+      "task_id": "82e2fac_3",
+      "scenario_id": "82e2fac"
+    },
+    {
+      "task_id": "e85d92a_3",
+      "scenario_id": "e85d92a"
+    },
+    {
+      "task_id": "34d9492_2",
+      "scenario_id": "34d9492"
+    },
+    {
+      "task_id": "cf6abd2_2",
+      "scenario_id": "cf6abd2"
+    },
+    {
+      "task_id": "b7a9ee9_2",
+      "scenario_id": "b7a9ee9"
+    },
+    {
+      "task_id": "3c13f5a_3",
+      "scenario_id": "3c13f5a"
+    },
+    {
+      "task_id": "3c13f5a_1",
+      "scenario_id": "3c13f5a"
+    },
+    {
+      "task_id": "d0b1f43_3",
+      "scenario_id": "d0b1f43"
+    },
+    {
+      "task_id": "e85d92a_1",
+      "scenario_id": "e85d92a"
+    },
+    {
+      "task_id": "229360a_2",
+      "scenario_id": "229360a"
+    },
+    {
+      "task_id": "aa8502b_1",
+      "scenario_id": "aa8502b"
+    },
+    {
+      "task_id": "cf6abd2_1",
+      "scenario_id": "cf6abd2"
+    },
+    {
+      "task_id": "27e1026_3",
+      "scenario_id": "27e1026"
+    },
+    {
+      "task_id": "ccb4494_1",
+      "scenario_id": "ccb4494"
+    },
+    {
+      "task_id": "287e338_2",
+      "scenario_id": "287e338"
+    },
+    {
+      "task_id": "29caf6f_3",
+      "scenario_id": "29caf6f"
+    },
+    {
+      "task_id": "3c13f5a_2",
+      "scenario_id": "3c13f5a"
+    },
+    {
+      "task_id": "60d0b5b_2",
+      "scenario_id": "60d0b5b"
+    },
+    {
+      "task_id": "6104387_3",
+      "scenario_id": "6104387"
+    },
+    {
+      "task_id": "229360a_1",
+      "scenario_id": "229360a"
+    },
+    {
+      "task_id": "287e338_3",
+      "scenario_id": "287e338"
+    },
+    {
+      "task_id": "e3d6c94_1",
+      "scenario_id": "e3d6c94"
+    }
+  ]
+}

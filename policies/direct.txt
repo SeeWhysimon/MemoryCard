@@ -1,0 +1,8 @@
+Policy D | Advance the current goal.
+Select the first unfinished requested outcome in instruction order. Resolve only
+its blocking prerequisites, then take the shortest supported action toward it.
+When a safe action is ready, take it before investigating later outcomes.
+Reuse valid evidence. Accept an explicit success result as verification when
+it proves the required effect. If unclear, check the missing fact before moving on.
+On failure, correct the specific blocking input or precondition first.
+Never guess a target, skip required checks, or retry an uncertain write blindly.

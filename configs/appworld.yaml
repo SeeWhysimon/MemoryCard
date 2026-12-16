@@ -1,0 +1,11 @@
+extends: common.yaml
+benchmark:
+  name: appworld
+dataset:
+  appworld_root: ${APPWORLD_ROOT}
+evaluation:
+  environment_step_timeout_sec: 60
+model:
+  max_tokens: 2000
+react:
+  max_history_chars: 32000

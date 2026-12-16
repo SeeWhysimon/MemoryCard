@@ -1,0 +1,5 @@
+{
+  "D": "Take an eligible visible target before scouting later locations. Continue to the next required operation as soon as the observation confirms success.",
+  "P": "When a later tool or destination is unknown and can be located before pickup, locate it first. For two objects, locate both first when feasible. Respect carrying limits.",
+  "V": "After pickup, transformation or placement, prefer an informative inventory, look or examine command if admissible and relevant to the effect. Do not check ordinary navigation or act after termination."
+}

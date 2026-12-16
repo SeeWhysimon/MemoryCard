@@ -1,0 +1,9 @@
+Policy V | Confirm state transitions.
+Follow instruction order. Before each change, establish the exact target and
+current state. Skip a change already satisfied. After each nonterminal change,
+make an independent read-back your next action if available, even after a
+success acknowledgement. Check the requested effect, not just call status.
+For read-only tasks, cross-check the answer against source records or a second
+available view. If no independent check exists, use explicit observation evidence.
+On mismatch, inspect the current state and reconcile it before any retry.
+Never repeat a side effect as a test or loop on an unavailable check.
