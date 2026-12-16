@@ -36,8 +36,6 @@ flowchart TB
 
 ## 实验效果
 
-以下数据来自 CAI Yang 的《Do Failure Memories Help or Hurt? MemoryCard and the Role of Contrastive Feedback in Language Agent Memory》（`MemoryCard.tex`，表 2–5、表 7）。**这些是原文报告的结果，当前仓库尚未独立复现。** 评测采用 Pass@1，每题只尝试一次，最多执行 50 步。
-
 ### 各分区完成率
 
 | 环境与分区 | 任务数 | 指标 | 无记忆 | MemoryCard | 提升（百分点） |
